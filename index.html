@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#120e1c">
+  <meta name="description" content="Маленькое письмо с одним-единственным вопросом.">
+  <title>Письмо для принцессы 💌</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="sky" id="sky" aria-hidden="true"></div>
+
+  <main class="wrap">
+    <article class="letter" id="letter">
+      <div class="letter__fold" aria-hidden="true"></div>
+
+      <header class="letter__head">
+        <p class="eyebrow">одна страничка · одно письмо · один вопрос</p>
+        <h1>для принцессы<span class="dot">.</span></h1>
+        <p class="signature">от меня, который всё время думает о тебе</p>
+      </header>
+
+      <div class="rule" aria-hidden="true"><span>♥</span></div>
+
+      <section class="body" aria-labelledby="mainQuestion">
+        <p class="hello">Привет, солнышко.</p>
+        <p class="lead">Я не стал писать длинно. У меня сегодня только один вопрос, и он весь тут:</p>
+
+        <h2 id="mainQuestion" class="question">что будем делать сегодня,<br><em>принцесса?</em></h2>
+
+        <div class="choices" id="choices" role="group" aria-labelledby="mainQuestion">
+          <button class="choice" type="button" data-choice="lepit">
+            <span class="choice__icon" aria-hidden="true">🫧</span>
+            <span class="choice__label">лепить</span>
+          </button>
+          <button class="choice" type="button" data-choice="mlbb">
+            <span class="choice__icon" aria-hidden="true">⚔️</span>
+            <span class="choice__label">играть млбб</span>
+          </button>
+          <button class="choice" type="button" data-choice="minecraft">
+            <span class="choice__icon" aria-hidden="true">⛏️</span>
+            <span class="choice__label">майнкрафт</span>
+          </button>
+          <button class="choice choice--wide" type="button" data-choice="video">
+            <span class="choice__icon" aria-hidden="true">📹</span>
+            <span class="choice__label">созвон по видео</span>
+          </button>
+          <button class="choice choice--quiet" type="button" data-choice="nothing">
+            <span class="choice__icon" aria-hidden="true">🌙</span>
+            <span class="choice__label">покачто нечего</span>
+          </button>
+        </div>
+
+        <div class="confirm" id="confirm" hidden>
+          <p class="confirm__question">точно солнышко? ты уверена?</p>
+          <div class="confirm__actions">
+            <button class="btn btn--yes" type="button" id="yesBtn">да</button>
+            <button class="btn btn--no" type="button" id="noBtn">нет, подумаю ещё</button>
+          </div>
+        </div>
+
+        <div class="answer" id="answer" hidden>
+          <p class="answer__text" id="answerText"></p>
+          <button class="again" type="button" id="againBtn">↺ выбрать ещё раз</button>
+        </div>
+
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+      </section>
+
+      <footer class="letter__foot">
+        <span class="seal" aria-hidden="true">♥</span>
+        <span>когда выберешь — мне сразу придёт сообщение в телеграм</span>
+      </footer>
+    </article>
+
+    <p class="under">сделано просто так. без повода. для тебя.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
